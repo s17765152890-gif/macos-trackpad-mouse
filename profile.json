@@ -1,0 +1,20 @@
+{
+  "macOS": {
+    "naturalScrolling": true,
+    "swipeBetweenSpaces": "threeFingers"
+  },
+  "scrollReverser": {
+    "testedVersion": "2.1.1",
+    "enabled": true,
+    "openAtLogin": true,
+    "trackpad": {
+      "vertical": "natural",
+      "horizontal": "matchVertical"
+    },
+    "mouse": {
+      "vertical": "classic",
+      "horizontal": "matchVertical",
+      "fixedStep": false
+    }
+  }
+}
